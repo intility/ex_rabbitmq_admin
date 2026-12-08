@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.3.6](https://github.com/intility/ex_rabbitmq_admin/compare/v0.3.5...v0.3.6) (2026-12-08)
+
+
+### Build System
+
+* **deps:** bump hackney from 4.12.4 to 4.12.5 ([#34](https://github.com/intility/ex_rabbitmq_admin/issues/34)) ([227dd03](https://github.com/intility/ex_rabbitmq_admin/commit/227dd037b426e80c97a7f63f04fd1acfcc089ca5))
+
 ## [0.3.5](https://github.com/intility/ex_rabbitmq_admin/compare/v0.3.4...v0.3.5) (2026-12-02)
 
 
