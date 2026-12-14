@@ -20,7 +20,7 @@ jobs:
       actions: read
       contents: read
       pull-requests: write
-    uses: intility/reusable-elixir/.github/workflows/elixir-test.yaml@306340f820a268e04290c2ae372485f58564a4a5 # v3.4.0
+    uses: intility/reusable-elixir/.github/workflows/elixir-test.yaml@b3dea4ae76ccfa28ea546b3ed882ffc5176915c1 # v3.4.1
     with:
       otp-version: "28.3"
       elixir-version: "1.19.4"
